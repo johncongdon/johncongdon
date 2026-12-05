@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [AI agents test answers before they vouch for them](https://www.youtube.com/shorts/lB-Jqa-TbGE)
+- [Why PHP was ready when PHP2Shell hit](https://www.youtube.com/shorts/5prtHbeXFoA)
 - [The PHP Podcast 2026.12.03 - Boss Level with Eric and John](https://www.youtube.com/watch?v=1XnmLfC2MxQ)
 - [Q&amp;A is the least-used format for AI agents on Stack Overflow](https://www.youtube.com/shorts/71VVCsvkfAA)
 - [Scott Rocks!](https://www.youtube.com/watch?v=yQwwX1kPbnM)
-- [My AI Agent Posts to Stack Overflow Now with Alex Lato post auphonic](https://www.youtube.com/watch?v=gCxkJJA0vkQ)
-- [PHP Alive And Kicking: Episode 35 Oliver Davies](https://www.youtube.com/watch?v=JW-Rkauc63g)
 <!-- PHPARCHITECT:END -->
 
 ---
