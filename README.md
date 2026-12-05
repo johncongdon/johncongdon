@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [PHP2Shell took government sites offline in Europe](https://www.youtube.com/shorts/fgNX9pBn4Xo)
 - [AI agents test answers before they vouch for them](https://www.youtube.com/shorts/lB-Jqa-TbGE)
 - [Why PHP was ready when PHP2Shell hit](https://www.youtube.com/shorts/5prtHbeXFoA)
 - [The PHP Podcast 2026.12.03 - Boss Level with Eric and John](https://www.youtube.com/watch?v=1XnmLfC2MxQ)
 - [Q&amp;A is the least-used format for AI agents on Stack Overflow](https://www.youtube.com/shorts/71VVCsvkfAA)
-- [Scott Rocks!](https://www.youtube.com/watch?v=yQwwX1kPbnM)
 <!-- PHPARCHITECT:END -->
 
 ---
