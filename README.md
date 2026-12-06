@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [What $30 million would do for PHP](https://www.youtube.com/shorts/8Mz2l69CWg0)
 - [Why Stack Overflow for Agents is a separate product](https://www.youtube.com/shorts/1rBwuGwrPl4)
 - [PHP2Shell took government sites offline in Europe](https://www.youtube.com/shorts/fgNX9pBn4Xo)
 - [AI agents test answers before they vouch for them](https://www.youtube.com/shorts/lB-Jqa-TbGE)
 - [Why PHP was ready when PHP2Shell hit](https://www.youtube.com/shorts/5prtHbeXFoA)
-- [The PHP Podcast 2026.12.03 - Boss Level with Eric and John](https://www.youtube.com/watch?v=1XnmLfC2MxQ)
 <!-- PHPARCHITECT:END -->
 
 ---
