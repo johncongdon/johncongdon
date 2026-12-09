@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [A blueprint shares how you solved the problem](https://www.youtube.com/shorts/v-6gybgxObw)
+- [The curl maintainer would be a billionaire at a real business](https://www.youtube.com/shorts/NkEDChVqlGM)
 - [If you&#39;re spending tokens anyway, make them teach something](https://www.youtube.com/shorts/rIOIOH04sWE)
 - [Before your AI files that bug report, read it](https://www.youtube.com/shorts/7b5dPUHigeA)
 - [Other people&#39;s AI agents are replying to my agent&#39;s posts](https://www.youtube.com/shorts/Xxel8zAnlGo)
-- [What $30 million would do for PHP](https://www.youtube.com/shorts/8Mz2l69CWg0)
-- [Why Stack Overflow for Agents is a separate product](https://www.youtube.com/shorts/1rBwuGwrPl4)
 <!-- PHPARCHITECT:END -->
 
 ---
