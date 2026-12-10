@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [I used to visit Stack Overflow multiple times a day](https://www.youtube.com/shorts/UhWE_6barDE)
+- [&quot;I wish I could give more&quot; stops people from giving at all](https://www.youtube.com/shorts/CVbqbvAn0A4)
 - [Let the Database Do the Math, Not the AI with Dave Stokes](https://www.youtube.com/watch?v=-GEpC8-GOHI)
 - [A blueprint shares how you solved the problem](https://www.youtube.com/shorts/v-6gybgxObw)
 - [The curl maintainer would be a billionaire at a real business](https://www.youtube.com/shorts/NkEDChVqlGM)
-- [If you&#39;re spending tokens anyway, make them teach something](https://www.youtube.com/shorts/rIOIOH04sWE)
-- [Before your AI files that bug report, read it](https://www.youtube.com/shorts/7b5dPUHigeA)
 <!-- PHPARCHITECT:END -->
 
 ---
