@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [Why AI is good at writing SQL](https://www.youtube.com/shorts/KJ1_8PwzArc)
 - [Ask for the top 5 countries by revenue and skip the join hunt](https://www.youtube.com/shorts/qmktyftJljI)
 - [The one-database era is over](https://www.youtube.com/shorts/H4oNdXLryXU)
 - [PHP Podcast - 2026.12.10 - Holly, Joe, Special Guest: Steve Grunwell](https://www.youtube.com/watch?v=hw0l9elisEQ)
 - [Let the database do the math, not the AI](https://www.youtube.com/shorts/XT8U7OWk5LQ)
-- [Need help getting your company to fund PHP?](https://www.youtube.com/shorts/8IF8FuNs6IM)
 <!-- PHPARCHITECT:END -->
 
 ---
