@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [What a Git certification tells me when I&#39;m hiring](https://www.youtube.com/shorts/V95sNHY0tMQ)
 - [Stop memorizing every database shell&#39;s quirks](https://www.youtube.com/shorts/gzaVXxwfEqU)
 - [Are Developer Certifications Worth It? With AmyJune Hineline](https://www.youtube.com/watch?v=4w0ygRKNjwQ)
 - [DBeaver asks before your schema goes to an LLM](https://www.youtube.com/shorts/X1LPnkZnhd4)
 - [The truth lives in your database](https://www.youtube.com/shorts/smL0sbKaT50)
-- [Why AI is good at writing SQL](https://www.youtube.com/shorts/KJ1_8PwzArc)
 <!-- PHPARCHITECT:END -->
 
 ---
