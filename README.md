@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [Some developers are still running PHP 5](https://www.youtube.com/shorts/INenMa3VnVc)
 - [Junior developers: build the side project first](https://www.youtube.com/shorts/ZD2SA1083NQ)
 - [PHP Podcast - 2026.12.17 - Joe, Sara, and Holly](https://www.youtube.com/watch?v=ta5SSfONoiQ)
 - [What a Git certification tells me when I&#39;m hiring](https://www.youtube.com/shorts/V95sNHY0tMQ)
 - [Stop memorizing every database shell&#39;s quirks](https://www.youtube.com/shorts/gzaVXxwfEqU)
-- [Are Developer Certifications Worth It? With AmyJune Hineline](https://www.youtube.com/watch?v=4w0ygRKNjwQ)
 <!-- PHPARCHITECT:END -->
 
 ---
