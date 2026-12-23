@@ -10,11 +10,11 @@ Podcaster on [PHPUgly][ws_phpugly] and [php[podcast]][ws_phparch].
 
 ### Latest php[architect] Videos
 <!-- PHPARCHITECT:START -->
+- [Your Legacy Tests Might Test Nothing, with Michał Kurzeja](https://www.youtube.com/watch?v=cOpLejktZBs)
 - [Why exam authors use AI inside the system only](https://www.youtube.com/shorts/7NjPcIKiJ7g)
 - [Would you let AI force push to main?](https://www.youtube.com/shorts/m1rmJsVUS7c)
 - [An MCP release deprecated an exam before beta](https://www.youtube.com/shorts/nbnoKdKDFBg)
 - [Some developers are still running PHP 5](https://www.youtube.com/shorts/INenMa3VnVc)
-- [Junior developers: build the side project first](https://www.youtube.com/shorts/ZD2SA1083NQ)
 <!-- PHPARCHITECT:END -->
 
 ---
